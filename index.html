@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Onda Azzurra</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Onda Azzurra, casa vacanze sul mare">
+<meta property="og:description" content="Sito di esempio: foto, prezzi mese per mese e calendario con il conto già fatto.">
+<meta property="og:url" content="https://savoranigabriele9.github.io/onda-azzurra/">
+<meta property="og:image" content="https://savoranigabriele9.github.io/onda-azzurra/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="claude:search" content="Sito di esempio per una casa vacanze sul mare in Sardegna, con contatti finti. Si apre con tende di lino sul balcone; ha un menù a tendina, foto delle stanze, prezzi mese per mese e un calendario che calcola il costo del soggiorno. Italiano e inglese.">
+<meta name="description" content="Monolocale con balcone sul mare nel sud della Sardegna. Spiaggetta e piscina del residence, prezzi mese per mese e calendario con il conto.">
+<meta name="theme-color" content="#17495a">
+<link rel="icon" href="img/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icona-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap">
+<style>
+/* Colori presi dalla casa: petrolio dei mobili, verde acqua, lino delle tende, corallo della porta. */
+:root{color-scheme:light;--petrolio:#17495a;--acqua:#bfe3df;--lino:#f4efe6;--corallo:#b8324a;--ink:#173540;--riga:#17495a33}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:60px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--lino);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,58px)}h3{font-size:26px}p{margin:0;max-width:60ch;text-wrap:pretty}img,svg{display:block;max-width:100%}
+.band{padding:clamp(64px,9vw,124px) max(5vw,18px)}.in{max-width:1200px;margin:auto}.piccolo{font-size:15px;line-height:1.5}
+.cifra{font-family:Figtree,system-ui,sans-serif;font-weight:600;font-variant-numeric:tabular-nums}
+a,button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--corallo);outline-offset:3px}.scuro :focus-visible{outline-color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border:0;border-radius:30px;background:var(--corallo);color:#fff;font-weight:600;text-decoration:none;transition:transform .25s}.btn:hover{transform:translateY(-2px)}
+.link{padding:10px 0;border:0;background:none;color:#a02a41;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.scuro{background:var(--petrolio);color:#fff}.onda{position:relative}
+.bordo{position:absolute;z-index:1;inset:auto 0 calc(100% - 1px) 0;height:80px;overflow:hidden;pointer-events:none}.marea{position:absolute;left:0;bottom:0;width:200%;max-width:none;height:clamp(24px,4vw,52px);animation:marea 16s linear infinite}.marea.b{animation-duration:25s;animation-direction:reverse;opacity:.5;height:clamp(36px,5.5vw,74px)}.ferma *{animation-play-state:paused!important}@keyframes marea{to{transform:translateX(-50%)}}
+.cornice{overflow:hidden;border-radius:12px;padding:0;border:0;background:#cfd8d6;display:block;width:100%;cursor:zoom-in}.cornice img{width:100%;height:100%;object-fit:cover}
+figure{margin:0}figcaption{padding-top:12px;font-size:15px;line-height:1.5}figcaption b{display:block;font:400 23px/1.25 Marcellus,Georgia,serif}
+@supports(animation-timeline:view()){.cornice img,.largo img{animation:respiro linear both;animation-timeline:view()}@keyframes respiro{from{transform:scale(1.14)}to{transform:scale(1)}}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;max-height:1080px;overflow:hidden;background:#0b1219;color:#fff}
+.piena{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:58% 26%}
+@media(min-width:700px){.m1 .vista,.m1 .sfoc{left:7%;width:86%}}
+.sfoc,.buio,.alone,#tenda{opacity:0;pointer-events:none}.buio{background:#0a121b}
+.ombra{background:linear-gradient(#0c202a70 0,#0c202a00 18%,#0c202a00 44%,#0c202a96 74%,#0c202ad0)}
+#tenda{position:absolute;inset:0;width:100%;height:100%}.m1 #tenda{opacity:1}
+.stella{display:none;position:absolute;z-index:1;top:60.6%;width:clamp(34px,3.9vw,60px);margin-top:calc(clamp(34px,3.9vw,60px)*-.42)}.persa #tenda,.persa .stella{visibility:hidden}.m1 .stella{display:block;animation:lega .7s 2.75s cubic-bezier(.3,1.5,.5,1) backwards}.stella.sx{left:max(-3px,3.4vw)}.stella.dx{right:max(-3px,3.4vw)}.stella.dx .giro{transform-origin:50% 50%;transform:rotate(23deg)}
+@keyframes lega{from{opacity:0;transform:translateY(-10px) scale(.7)}}
+.tit{position:absolute;z-index:2;inset:auto 0 clamp(38px,7vh,64px);text-align:center;padding:0 54px}.tit h1,.tit p{text-shadow:0 1px 14px #0c202a99;text-wrap:balance}.tit h1{font-size:clamp(43px,7.2vw,96px);line-height:1.04}.tit p{margin:14px auto 24px;font-size:clamp(17px,1.7vw,21px);max-width:34ch}
+.lingua{position:absolute;z-index:3;top:14px;right:max(6px,1.4vw);width:46px;height:46px;border-radius:50%;border:0;background:var(--petrolio);color:#fff;font-weight:600;font-size:15px}
+/* m1: tende di lino. m2: solo luce, per i telefoni che non reggono le tende. */
+.m1{--t:1.9s}.m2{--t:2.2s}.hero .tit>*{animation:entra 1.1s var(--t) cubic-bezier(.2,.7,.2,1) backwards}.hero .tit p{animation-delay:calc(var(--t) + .2s)}.hero .tit .btn{animation-delay:calc(var(--t) + .4s)}
+@keyframes entra{from{opacity:0;transform:translateY(18px)}}@keyframes appare{from{opacity:0}}@keyframes via{from{opacity:1}to{opacity:0}}
+.m2 .alone{position:absolute;left:66%;top:24%;width:90vmax;height:90vmax;margin:-45vmax 0 0 -45vmax;background:radial-gradient(#ffe2a8 0,#ffcf8f88 22%,#ffb87000 62%);animation:sorge 5s .4s ease-in-out backwards}.m2 .buio{animation:via 4s .2s cubic-bezier(.45,.05,.4,1) backwards}.m2 .sfoc{animation:via 3s 1s ease-in-out backwards}@keyframes sorge{0%{opacity:0;transform:scale(.25)}45%{opacity:.75}100%{opacity:0;transform:scale(1.3)}}
+.m1.fermo .buio{opacity:1;background:#2a2f39}.hero.fermo *{animation-play-state:paused!important}
+</style>
+<header class="hero m1 scuro" id="alba">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.getElementById('alba').classList.add('fermo')</script>
+<img class="piena vista" src="img/balcone.jpg" width="1200" height="1600" alt="Il balcone con tavolino e sedie, il mare della baia e il sole basso sulle colline">
+<img class="piena sfoc" src="img/balcone-sfocato.jpg" width="450" height="600" alt="">
+<div class="alone"></div><div class="piena ombra"></div><div class="piena buio"></div>
+<canvas id="tenda" aria-hidden="true"></canvas>
+<svg class="stella sx" viewBox="-4 -4 110 110" aria-hidden="true"><defs><radialGradient id="crema" cx=".42" cy=".36" r=".75"><stop offset="0" stop-color="#fffaf0"/><stop offset=".55" stop-color="#eee2cb"/><stop offset="1" stop-color="#c3ae88"/></radialGradient></defs><path fill="#2b2012" opacity=".3" transform="translate(2.500 4.500)" d="M52 3q5 0 6 7 2 17 7 26 11-1 26-8 7-3 8 2 2 5-5 8-16 8-25 16 2 12 11 27 4 7 0 10-5 3-10-3-10-13-20-19-10 6-18 21-4 7-9 4-5-2-2-9 7-17 8-28-9-8-25-13-7-2-6-7 1-6 9-4 17 4 29 3 5-9 8-26 1-7 8-7z"/><path fill="url(#crema)" stroke="#a8936d" stroke-width="1.2" d="M52 3q5 0 6 7 2 17 7 26 11-1 26-8 7-3 8 2 2 5-5 8-16 8-25 16 2 12 11 27 4 7 0 10-5 3-10-3-10-13-20-19-10 6-18 21-4 7-9 4-5-2-2-9 7-17 8-28-9-8-25-13-7-2-6-7 1-6 9-4 17 4 29 3 5-9 8-26 1-7 8-7z"/><g fill="#b59f78"><circle cx="51" cy="16" r="1.5"/><circle cx="51" cy="25" r="1.7"/><circle cx="51" cy="35" r="1.9"/><circle cx="85" cy="34" r="1.5"/><circle cx="75" cy="38" r="1.7"/><circle cx="65" cy="43" r="1.9"/><circle cx="73" cy="79" r="1.5"/><circle cx="67" cy="70" r="1.7"/><circle cx="60" cy="61" r="1.9"/><circle cx="33" cy="83" r="1.5"/><circle cx="37" cy="73" r="1.7"/><circle cx="43" cy="62" r="1.9"/><circle cx="15" cy="41" r="1.5"/><circle cx="26" cy="43" r="1.7"/><circle cx="37" cy="46" r="1.9"/><circle cx="51" cy="49" r="2.4"/></g></svg>
+<svg class="stella dx" viewBox="-4 -4 110 110" aria-hidden="true"><g class="giro"><path fill="#2b2012" opacity=".3" transform="translate(2.500 4.500)" d="M52 3q5 0 6 7 2 17 7 26 11-1 26-8 7-3 8 2 2 5-5 8-16 8-25 16 2 12 11 27 4 7 0 10-5 3-10-3-10-13-20-19-10 6-18 21-4 7-9 4-5-2-2-9 7-17 8-28-9-8-25-13-7-2-6-7 1-6 9-4 17 4 29 3 5-9 8-26 1-7 8-7z"/><path fill="url(#crema)" stroke="#a8936d" stroke-width="1.2" d="M52 3q5 0 6 7 2 17 7 26 11-1 26-8 7-3 8 2 2 5-5 8-16 8-25 16 2 12 11 27 4 7 0 10-5 3-10-3-10-13-20-19-10 6-18 21-4 7-9 4-5-2-2-9 7-17 8-28-9-8-25-13-7-2-6-7 1-6 9-4 17 4 29 3 5-9 8-26 1-7 8-7z"/><g fill="#b59f78"><circle cx="51" cy="16" r="1.5"/><circle cx="51" cy="25" r="1.7"/><circle cx="51" cy="35" r="1.9"/><circle cx="85" cy="34" r="1.5"/><circle cx="75" cy="38" r="1.7"/><circle cx="65" cy="43" r="1.9"/><circle cx="73" cy="79" r="1.5"/><circle cx="67" cy="70" r="1.7"/><circle cx="60" cy="61" r="1.9"/><circle cx="33" cy="83" r="1.5"/><circle cx="37" cy="73" r="1.7"/><circle cx="43" cy="62" r="1.9"/><circle cx="15" cy="41" r="1.5"/><circle cx="26" cy="43" r="1.7"/><circle cx="37" cy="46" r="1.9"/><circle cx="51" cy="49" r="2.4"/></g></g></svg>
+<div class="tit"><h1>Onda Azzurra</h1><p>Un monolocale a picco sul mare della Sardegna.</p><a class="btn" href="#scrivi">Scegli le date</a></div>
+<button class="lingua" id="lingua" type="button" aria-label="English version">EN</button>
+</header>
+
+<style>
+.barra{position:fixed;z-index:20;left:0;right:0;top:0;display:flex;align-items:center;gap:clamp(18px,2.6vw,38px);padding:9px max(5vw,18px);background:#fff;box-shadow:0 1px 0 var(--riga);transform:translateY(-110%);visibility:hidden;transition:transform .35s,visibility .35s}.barra.su{transform:none;visibility:visible}
+.barra>*{flex:none;white-space:nowrap}.barra>b{font:400 23px Marcellus,Georgia,serif;margin-right:auto}.barra a:not(.btn){text-decoration:none;font-weight:500;padding:10px 0}.barra a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}.barra .btn{min-height:46px;padding:0 24px}.barra p{display:none}
+@media(min-width:761px){.barra{padding-left:calc(max(14px,1.4vw) + 140px)}}
+@media(max-width:760px){html{scroll-padding-top:0}.barra{top:auto;bottom:0;justify-content:space-between;padding:10px 18px max(10px,env(safe-area-inset-bottom));transform:translateY(110%);box-shadow:0 -1px 0 var(--riga)}.barra>b,.barra a:not(.btn){display:none}.barra p{display:block;font-size:14px;line-height:1.3}.barra strong{display:block;font-size:20px;line-height:1.2}}
+@media(max-width:350px){.barra{padding-left:14px;padding-right:14px;gap:10px}.barra .btn{padding:0 15px;font-size:15px}.barra strong{font-size:17px}}
+</style>
+<style>
+/* Menù a tendina: scende come un telo di lino. */
+#menu{position:fixed;z-index:30;top:10px;left:max(14px,1.4vw);transition:transform .3s,visibility .3s}
+#apriMenu{display:flex;align-items:center;gap:11px;height:46px;padding:0 20px 0 17px;border:1px solid #ffffff66;border-radius:23px;background:var(--petrolio);color:#fff;font-weight:600;font-size:16px}
+#apriMenu i{position:relative;width:18px;height:12px}#apriMenu i::before,#apriMenu i::after{content:"";position:absolute;left:0;right:0;height:2px;border-radius:2px;background:#fff;transition:transform .3s,top .3s}#apriMenu i::before{top:1px}#apriMenu i::after{top:9px}
+#menu.aperto i::before{top:5px;transform:rotate(45deg)}#menu.aperto i::after{top:5px;transform:rotate(-45deg)}
+#tendina{position:absolute;top:56px;left:0;width:min(290px,calc(100vw - 28px));max-height:calc(100vh - 150px);overflow-y:auto;margin:0;padding:8px 22px 14px;list-style:none;background:var(--lino);color:var(--ink);border-radius:6px 6px 16px 16px;border-top:4px solid var(--corallo);clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .45s cubic-bezier(.3,.8,.3,1),visibility .45s}
+#menu.aperto #tendina{clip-path:inset(0);visibility:visible}
+#tendina li+li{border-top:1px solid var(--riga)}#tendina a{display:flex;align-items:center;min-height:48px;font:400 21px/1.2 Marcellus,Georgia,serif;text-decoration:none}#tendina a:hover{color:var(--corallo)}#tendina a:focus-visible{outline-offset:-2px}
+@media(max-width:760px){#menu.via #apriMenu{width:46px;padding:0;gap:0;justify-content:center;font-size:0}}
+</style>
+<nav id="menu" aria-label="Sezioni"><button id="apriMenu" type="button" aria-expanded="false" aria-controls="tendina"><i aria-hidden="true"></i>Menu</button><ul id="tendina"><li><a href="#casa">La casa</a></li><li><a href="#stanze">Le stanze</a></li><li><a href="#mare">Il mare</a></li><li><a href="#prezzi">Prezzi</a></li><li><a href="#giorno">Una giornata qui</a></li><li><a href="#scrivi">Calendario</a></li><li><a href="#info">Per prenotare</a></li></ul></nav>
+<div class="barra" id="barra"><b>Onda Azzurra</b><p class="vivo"><strong class="cifra" id="barraPrezzo"></strong><span id="barraNota"></span></p><a class="btn" href="#scrivi">Scegli le date</a></div>
+
+<style>
+.due{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:40px clamp(36px,6vw,90px);align-items:center}.due h2+p{margin-top:22px}.due p+p{margin-top:14px}.alta{aspect-ratio:4/5}
+.fatti{list-style:none;margin:38px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.fatti li{border-top:1px solid var(--riga);padding:14px 0 18px;font-size:15px;line-height:1.45}.fatti b{display:block;margin-bottom:3px;font:400 22px/1.2 Marcellus,Georgia,serif;color:var(--corallo)}
+</style>
+<section class="band" id="casa"><div class="in due">
+<div><h2>La prima cosa che vedi è il mare</h2><p>Non serve nemmeno alzarsi. Dal letto lo sguardo passa la porta finestra, il balcone, la baia, e si ferma sulle colline dall'altra parte. Poi viene il caffè, fuori, al tavolino azzurro.</p><p>È un monolocale semplice e allegro, dentro un residence a picco sul mare. Se cerchi pace e non il lusso, sei nel posto giusto.</p>
+<ul class="fatti"><li><b>Monolocale</b><span>con la zona notte dietro una porta scorrevole</span></li><li><b>Balcone sul mare</b><span>con tavolino e due sedie</span></li><li><b>Spiaggetta e piscina</b><span>nel residence, la piscina d'estate</span></li><li><b data-f="durata">Da 3 a 28 notti</b><span data-f="stagione">prezzi da aprile a ottobre</span></li></ul></div>
+<button class="cornice alta" type="button"><img data-src="img/letto-vista.jpg" width="1000" height="1333" alt="Il mare visto dal letto, oltre la porta finestra e il balcone"></button>
+</div></section>
+
+<style>
+#stanze{background:#fff}#stanze .in>p{margin:20px 0 44px}
+.muro{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:34px 18px}.muro figure{grid-column:span 2}.muro .g4{grid-column:span 4}.muro .cornice{height:clamp(300px,38vw,500px)}
+.agi{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}.agi li{padding:13px 0;border-top:1px solid #17495a4d;font-weight:500}#stanze h3{margin-top:60px}
+/* sul telefono le foto scorrono di lato */
+@media(max-width:760px){.muro,.riva{display:flex!important;gap:14px;margin-left:calc(-1*max(5vw,18px));margin-right:calc(-1*max(5vw,18px));padding:0 max(5vw,18px);scroll-padding:0 max(5vw,18px);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}.muro::-webkit-scrollbar,.riva::-webkit-scrollbar{display:none}.muro figure,.riva figure{flex:none;width:80%;scroll-snap-align:start}.muro .cornice{height:min(84vw,460px)}.muro .cornice:focus-visible,.riva .cornice:focus-visible{outline-offset:-4px}.agi{grid-template-columns:1fr 1fr;gap:0 18px}.agi li{font-size:16px;line-height:1.4}#stanze h3{margin-top:44px}}
+</style>
+<section class="band" id="stanze"><div class="in">
+<h2>Una casa piena di pesci</h2><p>Nuotano sulle porte, sulle mensole, perfino in cucina. Tutto il resto è bianco, azzurro e legno chiaro, con il sole che entra e disegna le righe sul divano.</p>
+<div class="muro">
+<figure class="g4"><button class="cornice" type="button"><img data-src="img/soggiorno.jpg" loading="lazy" width="1600" height="1200" alt="Il soggiorno con il divano a righe, il tavolo bianco e la porta aperta sul balcone"></button><figcaption><b>Il soggiorno</b>Divano, tavolo che si apre e il mare in fondo alla stanza.</figcaption></figure>
+<figure><button class="cornice" type="button"><img data-src="img/porta.jpg" loading="lazy" width="1000" height="1333" alt="La porta scorrevole dipinta con pesci, coralli e granchi"></button><figcaption><b>La porta dell'acquario</b>Scorre e separa la zona notte dal soggiorno.</figcaption></figure>
+<figure><button class="cornice" type="button"><img data-src="img/camera.jpg" loading="lazy" width="1000" height="1333" alt="La camera con letto matrimoniale verde acqua e ventilatore a pale"></button><figcaption><b>La zona notte</b>Letto matrimoniale e ventilatore a pale color mare.</figcaption></figure>
+<figure class="g4"><button class="cornice" type="button"><img data-src="img/divano.jpg" style="object-position:50% 72%" loading="lazy" width="1000" height="1333" alt="Il divano a righe blu e sabbia con cassettone sotto"></button><figcaption><b>L'angolo del pomeriggio</b>Per un libro, una pennica o tutte e due.</figcaption></figure>
+<figure><button class="cornice" type="button"><img data-src="img/cucina.jpg" style="object-position:50% 90%" loading="lazy" width="820" height="1094" alt="La cucina blu con quattro piastre e lavello"></button><figcaption><b>La cucina</b>Microonde e le basi già pronte: sale, zucchero, caffè.</figcaption></figure>
+<figure><button class="cornice" type="button"><img data-src="img/bagno.jpg" loading="lazy" width="945" height="1262" alt="Il bagno con specchio tondo, lavabo e pesciolini sulle piastrelle"></button><figcaption><b>Il bagno</b>Specchio tondo e pesciolini anche qui.</figcaption></figure>
+<figure><button class="cornice" type="button"><img data-src="img/armadio.jpg" loading="lazy" width="900" height="1200" alt="L'armadio a giorno con mensole e grucce"></button><figcaption><b>L'armadio</b>Mensole e grucce, per disfare davvero la valigia.</figcaption></figure>
+</div>
+<h3>Quello che trovi</h3>
+<ul class="agi"><li>Balcone vista mare</li><li>Wi-Fi</li><li>Parcheggio</li><li>Aria condizionata</li><li>Ventilatore a pale</li><li>TV</li><li>Microonde</li><li>Ombrellone e 2 lettini</li><li>Biancheria su richiesta</li><li>Non si fuma in casa</li></ul>
+</div></section>
+
+<style>
+#voci .cornice{aspect-ratio:4/3}blockquote{margin:28px 0 0}blockquote p{font:400 clamp(20px,2.1vw,25px)/1.38 Marcellus,Georgia,serif}cite{display:block;margin-top:6px;font-style:normal;color:var(--acqua)}
+</style>
+
+
+<style>
+.largo{overflow:hidden;height:clamp(300px,58vw,760px);background:#1b7f95}.largo img{width:100%;height:100%;object-fit:cover}
+#acque{padding-top:clamp(40px,5vw,74px)}.riva{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px;margin-top:clamp(44px,6vw,80px)}.riva .cornice{aspect-ratio:3/2}
+.vicine{list-style:none;margin:clamp(48px,6vw,80px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 40px}.vicine li{border-top:1px solid #ffffff4d;padding-top:18px}.vicine h3{margin-bottom:6px;color:var(--acqua)}
+</style>
+<div class="largo" id="mare"><img data-src="img/cala.jpg" width="1632" height="800" alt="La cala vista dal giardino: acqua turchese, spiaggia, agavi e buganvillee"></div>
+<section class="band onda scuro" id="acque"><div class="bordo"><svg class="marea b" viewBox="0 0 2880 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#17495a" d="M0 30q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0V60H0z"/></svg><svg class="marea" viewBox="0 0 2880 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#17495a" d="M0 30q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0V60H0z"/></svg></div><div class="in">
+<div class="due"><div><h2>La spiaggetta, la piscina, e poi tutto il resto</h2><p>Sotto le agavi e le buganvillee c'è la spiaggetta di ciottoli del residence: l'ombrellone e i due lettini li trovi già in casa. Poco più su, la piscina a sfioro guarda l'orizzonte.</p><p>Piscina, bar e market sono aperti durante la stagione estiva.</p></div>
+<figure><button class="cornice" style="aspect-ratio:1" type="button"><img data-src="img/residence.jpg" loading="lazy" width="945" height="1262" style="object-position:50% 62%" alt="Il residence a picco sul mare, visto dalla spiaggetta di ciottoli"></button><figcaption>Il residence, visto dalla spiaggetta</figcaption></figure></div>
+<div class="riva"><figure><button class="cornice" type="button"><img data-src="img/piscina.jpg" loading="lazy" width="1632" height="650" alt="La grande piscina affacciata sul mare, con un isolotto all'orizzonte"></button><figcaption>La piscina davanti all'orizzonte</figcaption></figure><figure><button class="cornice" type="button"><img data-src="img/sassi.jpg" loading="lazy" width="1148" height="861" alt="Torri di sassi in equilibrio sulla spiaggetta, con il mare dietro"></button><figcaption>Sassi in equilibrio, sotto casa</figcaption></figure></div>
+<ul class="vicine"><li><h3>Le spiagge vicine</h3><p>A pochi minuti di auto, per i giorni in cui non hai voglia di decidere.</p></li><li><h3>Tuerredda</h3><p>A circa 20 minuti: sabbia chiara e un isolotto davanti, che sembra messo lì apposta.</p></li><li><h3>Is Arenas Biancas</h3><p>A circa 20 minuti: il nome dice già tutto, sabbie bianche.</p></li></ul>
+</div></section>
+
+<style>
+#prezzi .due{align-items:start}.mesi{list-style:none;margin:30px 0 0;padding:0}.mesi button{display:grid;grid-template-columns:5.6em minmax(0,1fr) 7em;gap:14px;align-items:center;width:calc(100% + 20px);min-height:46px;padding:0 10px;margin:0 -10px;border:0;border-radius:10px;background:none;text-align:left}.mesi button:hover{background:#fff}.mesi i{display:block;height:20px;border-radius:10px;background:var(--petrolio)}.mesi .top i{background:var(--corallo)}.mesi b{text-align:right;white-space:nowrap}
+.sconto{background:var(--corallo);color:#fff;border-radius:14px;padding:24px 26px;margin-bottom:20px;max-width:none}.sconto b{display:block;font-size:32px;line-height:1.2}
+.info{margin:0}.info div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--riga)}.info dd{margin:0;text-align:right}
+</style>
+<section class="band" id="prezzi"><div class="in due">
+<div><h2>Quanto costa una notte</h2><p data-f="minimo">Per 2 ospiti, con un soggiorno di almeno 3 notti.</p><ul class="mesi vivo" id="mesi"></ul><p class="piccolo" style="margin-top:14px">Scegli un mese per aprirlo sul calendario.</p></div>
+<div><p class="sconto"><b class="cifra" data-f="sconto">10% in meno</b>se resti almeno una settimana.</p><dl class="info vivo" id="extra"></dl></div>
+</div></section>
+
+<style>
+#giorno{background:#fff}.arco{width:100%;height:auto;margin-top:30px;overflow:visible}
+.ore{position:relative;list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 28px}.ore b{display:block;font-size:34px;line-height:1.1;color:var(--corallo);margin-bottom:8px}.ore h3{margin-bottom:6px}
+@media(max-width:900px){.arco{display:none}.ore{grid-template-columns:1fr;gap:38px;padding-left:44px}.ore b{font-size:27px;margin-bottom:4px}}
+/* sul telefono: un punto fermo per ogni ora, che si accende quando ci arrivi */
+@media(max-width:900px){.ore li{position:relative}.ore li::before{content:"";position:absolute;z-index:1;box-sizing:border-box;left:-43px;top:2px;width:26px;height:26px;border-radius:50%;background:var(--corallo);border:5px solid var(--acqua);transition:background .5s,border-color .5s,transform .6s cubic-bezier(.3,1.5,.5,1)}
+.ore li:not(:last-child)::after{content:"";position:absolute;left:-31px;top:32px;bottom:-36px;width:2px;border-radius:2px;background:var(--corallo);opacity:.55;transform-origin:50% 0;transition:transform .8s cubic-bezier(.4,0,.2,1)}
+.ore.segue li:not(.ci)::before{background:#fff;border-color:#17495a33;transform:scale(.72)}.ore.segue li:not(.passata)::after{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){.ore li::before,.ore li::after{transition:none!important}}
+</style>
+<section class="band" id="giorno"><div class="in"><h2>Una giornata senza programma</h2>
+<svg class="arco" id="arco" viewBox="0 0 1000 230" aria-hidden="true"><path id="via" d="M30 214Q500-190 970 214" fill="none" stroke="#b8324a" stroke-width="2.5" stroke-dasharray="2 12" stroke-linecap="round"/><path d="M0 216H1000" stroke="#b8324a" stroke-width="2.5"/><g id="astro" transform="translate(500 12)"><circle r="34" fill="#bfe3df"/><circle r="22" fill="#b8324a"/></g></svg>
+<ol class="ore" id="ore"><li><b class="cifra">7:00</b><h3>La luce</h3><p>Entra piano dalle tende. Puoi alzarti o fare finta di niente.</p></li><li><b class="cifra">9:00</b><h3>Il primo bagno</h3><p>Quando l'acqua è ancora ferma e la spiaggetta è quasi tua.</p></li><li><b class="cifra">14:00</b><h3>L'ombra</h3><p>Pranzo leggero, tende tirate e silenzio.</p></li><li><b class="cifra">20:00</b><h3>Il balcone</h3><p>Due sedie, qualcosa di fresco e il sole che scende dietro le colline.</p></li></ol></div></section>
+
+<style>
+.sera{position:relative;height:clamp(440px,56vw,820px);background:#6b5a55}.sera img{object-position:54% 50%}.sera figcaption{position:absolute;inset:0;padding:clamp(28px,4.5vw,64px) max(5vw,18px);color:#fff;background:linear-gradient(#14283499,#14283400 48%)}.sera h2{margin:0 auto;max-width:1200px}
+</style>
+<figure class="largo sera"><img data-src="img/sera.jpg" loading="lazy" width="2048" height="899" alt="Il sole basso dietro le colline, riflesso nella piscina davanti al mare"><figcaption><h2>E la sera il cielo<br>finisce in piscina</h2></figcaption></figure>
+
+<style>
+#scrivi .in>p{margin-top:20px}.piano{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:38px;align-items:start}
+.foglio{background:#fff;border-radius:18px;padding:clamp(16px,2.6vw,32px)}
+.tappe{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tappe div{padding:10px 14px 11px;border:1px solid var(--riga);border-radius:12px;font-size:14px;line-height:1.35}.tappe b{display:block;font-size:17px;font-weight:600}.tappe .ora{border-color:var(--corallo);box-shadow:inset 0 0 0 1px var(--corallo)}
+.testa{position:relative;margin-top:22px}.freccia{position:absolute;z-index:1;top:-2px;width:46px;height:46px;border:1px solid var(--riga);border-radius:50%;background:#fff}.freccia:hover:not(:disabled){background:var(--acqua)}.freccia:disabled{opacity:.3;cursor:default}.freccia svg{margin:auto;width:20px}#prima{left:0}#dopo{right:0}
+.griglie{display:grid;grid-template-columns:repeat(var(--m,1),minmax(0,1fr));gap:44px}.mese h3{text-align:center;font-size:24px}.mese h3 span{font:500 20px Figtree,system-ui,sans-serif}.mese h3+p{text-align:center;max-width:none;font-size:15px;line-height:1.4;margin:2px 0 12px}
+.sett{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:3px}.nomi span{text-align:center;font-size:13px;font-weight:500;color:#4c676f;padding-bottom:6px}
+.g{position:relative;height:46px;padding:0;border:0;background:none;font-weight:500;font-variant-numeric:tabular-nums;-webkit-tap-highlight-color:transparent}.g i{display:grid;place-items:center;width:44px;height:44px;max-width:100%;margin:1px auto;border-radius:50%;font-style:normal}.g:hover:not([aria-disabled=true]) i{box-shadow:inset 0 0 0 2px var(--petrolio)}.g[aria-disabled=true]{color:#93a2a6;font-weight:400;cursor:default}.g.occ i{text-decoration:line-through}.g:focus-visible{outline-offset:-2px;border-radius:12px}
+.g.tra{background:var(--acqua);color:var(--ink);box-shadow:.7px 0 0 var(--acqua),-.7px 0 0 var(--acqua)}.g.da{background:linear-gradient(90deg,#fff0 50%,var(--acqua) 50%)}.g.fin{background:linear-gradient(90deg,var(--acqua) 50%,#fff0 50%)}.g.tra:nth-child(7n+1),.g.fin:nth-child(7n+1){border-radius:23px 0 0 23px;box-shadow:none}.g.tra:nth-child(7n){border-radius:0 23px 23px 0;box-shadow:-.7px 0 0 var(--acqua)}.g:is(.sola,.da,.fin) i{background:var(--corallo);color:#fff;font-weight:600;box-shadow:none!important}
+#avviso{min-height:1.5em;margin-top:12px;font-weight:600;color:#a02a41;font-size:16px}#calNota{margin-top:4px}
+.linea{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--riga)}.linea small{display:block;font-size:14px;line-height:1.4}.passi{display:flex;align-items:center;gap:6px}.passi button{width:44px;height:44px;border:1px solid var(--riga);border-radius:50%;background:#fff;font-size:22px;line-height:1}.passi button:hover:not(:disabled){background:var(--acqua)}.passi button:disabled{opacity:.3;cursor:default}.passi output{min-width:1.8em;text-align:center;font-size:19px}
+#biancheria{appearance:none;flex:none;position:relative;width:54px;height:32px;margin:6px 0;border-radius:16px;background:#8fa1a6;cursor:pointer;transition:background .2s}#biancheria::after{content:"";position:absolute;left:3px;top:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .2s}#biancheria:checked{background:var(--petrolio)}#biancheria:checked::after{transform:translateX(22px)}
+.righe{margin:14px 0 0}.righe div{display:flex;justify-content:space-between;gap:18px;padding:5px 0;font-size:16px;line-height:1.45}.righe dt{min-width:0}.intero{white-space:nowrap}.righe dd{flex:none;margin:0;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.totale{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 14px;margin:12px 0 8px;padding-top:14px;border-top:2px solid var(--ink)}.totale b{font-size:clamp(27px,3vw,34px);line-height:1.1;color:var(--corallo);text-align:right;white-space:nowrap;margin-left:auto}
+#nome{display:block;width:100%;height:50px;margin:6px 0 0;padding:0 14px;border:1px solid #6d8389;border-radius:10px;background:#fff;font-size:16px}.camponome{display:block;margin-top:20px;font-size:15px;font-weight:500}
+#testo{margin-top:16px;padding:16px 18px;background:var(--acqua);border-radius:4px 18px 18px 18px;white-space:pre-line;font-size:16px;line-height:1.5}.invio{margin-top:18px;font-weight:600}.wapp{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:10px}.wapp .btn{padding:0 14px}.altri{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:8px}#esito{min-height:1.5em;font-size:15px;font-weight:500}
+@media(min-width:700px){.griglie{--m:2}}@media(min-width:1001px){.piano{grid-template-columns:minmax(0,1fr) 392px}.griglie{--m:1}#conto{position:sticky;top:82px}}@media(min-width:1200px){.griglie{--m:2;gap:36px}}
+@media(min-width:1001px) and (max-width:1199px){.foglio.cal{max-width:560px}}
+</style>
+<section class="band" id="scrivi"><div class="in">
+<h2>Quando vuoi svegliarti qui?</h2><p>Scegli il giorno di arrivo e poi quello di partenza. Il conto si fa da solo e il messaggio è già scritto.</p>
+<noscript><p>Per vedere il calendario attiva JavaScript, oppure scrivi a info@esempio.it.</p></noscript>
+<div class="piano" id="piano">
+<div class="foglio cal vivo" id="cal">
+<div class="tappe" id="tappe"></div>
+<div class="testa"><button class="freccia" id="prima" type="button"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.500 10l6 6"/></svg></button><button class="freccia" id="dopo" type="button"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.500 4l6 6-6 6"/></svg></button><div class="griglie" id="griglie"></div></div>
+<p id="avviso" role="status"></p><p class="piccolo" id="calNota"></p>
+</div>
+<div class="foglio" id="conto">
+<h3>Il tuo soggiorno</h3>
+<div class="linea" style="margin-top:8px"><span id="chi1">Persone</span><div class="passi vivo" role="group" aria-labelledby="chi1"><button id="meno" type="button">−</button><output class="cifra" id="quanti">2</output><button id="piu" type="button">+</button></div></div>
+<label class="linea" for="biancheria"><span>Biancheria<small class="vivo" id="biancheriaNota"></small></span><input type="checkbox" role="switch" id="biancheria"></label>
+<div class="vivo" id="somma" aria-live="polite"></div>
+<label class="camponome">Il tuo nome, se vuoi<input id="nome" autocomplete="given-name" maxlength="40"></label>
+<p class="vivo" id="testo"></p>
+<p class="invio">Mandalo su WhatsApp a</p><div class="wapp vivo" id="wapp"></div>
+<div class="altri"><button class="link" id="copia" type="button">Copia il messaggio</button><a class="link" id="posta">Scrivi un'email</a></div><p id="esito" class="vivo" role="status"></p>
+</div>
+</div></div></section>
+
+<style>
+#info{background:#fff}.tre{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:52px clamp(36px,5vw,72px)}.tre h2{font-size:clamp(28px,3vw,36px);margin-bottom:20px}.sapere{list-style:none;margin:0;padding:0}.sapere li{padding:13px 0;border-top:1px solid var(--riga)}
+.persona{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;padding:8px 0;border-top:1px solid var(--riga)}.persona b{flex:1 0 100%;padding-top:6px;font:400 23px/1.2 Marcellus,Georgia,serif}.persona a{padding:10px 0}#dove p{border-top:1px solid var(--riga);padding:13px 0 6px}#dove .btn{margin-top:14px;background:var(--petrolio)}
+</style>
+<section class="band" id="info"><div class="in tre">
+<div><h2>Per prenotare</h2><ul class="sapere"><li>Acconto del 30% alla prenotazione, saldo almeno 2 settimane prima dell'arrivo.</li><li data-f="cauzione">Cauzione di 100 €, restituita a fine soggiorno.</li><li>Si firma un contratto di locazione e ricevi una ricevuta. Non emettiamo fattura.</li><li data-f="massimo">Si può restare fino a 28 notti. Durante il soggiorno non ci sono pulizie né cambio lenzuola.</li></ul></div>
+<div id="dove"><h2>Dove siamo</h2><p>Sardegna del sud<br>Indirizzo di esempio</p></div>
+<div><h2>Chi ti risponde</h2><div class="vivo" id="persone"></div></div>
+</div></section>
+
+<style>
+.notte{position:relative;height:clamp(420px,58vw,820px);background:#1d3a4b}.notte img{object-position:50% 60%}.notte figcaption{position:absolute;inset:0;padding:clamp(30px,5vw,72px) max(5vw,18px);color:#fff;background:linear-gradient(#10243399 0,#10243300 52%)}.notte figcaption>div{max-width:1200px;margin:auto}.notte p{margin:14px 0 24px;font-size:17px}
+footer{padding:6px 18px 40px;text-align:center;font-size:15px}footer p{margin:4px auto}@media(max-width:760px){footer.scuro{padding-bottom:104px}.notte .btn{display:none}}footer button{min-height:44px;border:0;background:none;text-decoration:underline;text-underline-offset:5px}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:96vh}dialog::backdrop{background:#0c202aee}dialog img{max-width:96vw;max-height:80vh;border-radius:8px;margin:auto}dialog p{color:#fff;text-align:center;margin:10px auto 0;font-size:15px}.giri{display:flex;justify-content:center;gap:8px;margin-top:12px}.giri .btn{padding:0 20px;background:var(--petrolio)}#chiudi{background:var(--corallo)}
+</style>
+<figure class="largo notte scuro"><img data-src="img/notte.jpg" loading="lazy" width="1263" height="943" alt="La baia dal balcone dopo il tramonto, con la piscina illuminata"><figcaption><div><h2>Buonanotte dal balcone</h2><p>Domani, di nuovo il mare.</p><a class="btn" href="#scrivi">Scegli le date</a></div></figcaption></figure>
+<footer class="scuro onda"><div class="bordo"><svg class="marea b" viewBox="0 0 2880 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#17495a" d="M0 30q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0V60H0z"/></svg><svg class="marea" viewBox="0 0 2880 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#17495a" d="M0 30q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0q90-34 180 0t180 0V60H0z"/></svg></div><p>Onda Azzurra, sito di esempio. Contatti e disponibilità sono inventati.</p><p>Sito creato da StudioSitiWeb</p><p class="vivo" id="cin">CIN DI ESEMPIO</p><p>Locazione turistica non imprenditoriale</p><p>Questo sito non usa cookie.</p><p><button id="lingua2" type="button">English version</button></p></footer>
+<dialog id="grande" class="scuro" style="background:none" aria-label="Foto ingrandita"><img alt=""><p class="vivo" id="didascalia"></p><div class="giri"><button class="btn" id="indietro" type="button">Indietro</button><button class="btn" id="chiudi" type="button">Chiudi</button><button class="btn" id="avanti" type="button">Avanti</button></div></dialog>
+
+<script>
+// APERTURA: le tende di lino si aprono sulla foto del balcone e si legano con la stella marina.
+{
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,alba=document.getElementById('alba');
+const lino=(()=>{const c=document.getElementById('tenda');let gl=null;try{gl=c.getContext('webgl',{premultipliedAlpha:true,alpha:true,antialias:false})}catch{}if(!gl)return null;
+const V='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}',F=`precision highp float;uniform vec2 r;uniform float t,ap,nf;
+const float YT=.60;
+float h1(float n){return fract(sin(n*91.7)*4375.5);}
+float ns(float x){float i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(h1(i),h1(i+1.),f);}
+float qd(float x){return x*x;}
+float ez(float x){x=clamp(x,0.,1.);return x*x*x*(x*(x*6.-15.)+10.);}
+void main(){vec2 p=gl_FragCoord.xy/r;float y=1.-p.y,L=step(p.x,.5),s=mix(1.-p.x,p.x,L),sd=L*7.3;
+// apertura: il basso segue l'alto con un po' di ritardo, poi la corda stringe
+float lag=.16*y*y,o=ez((t-1.1)/3.6-lag),mv=o*(1.-o)*4.,lega=ez((t-3.1)/2.3);
+float quiete=t<5.?1.:exp(-(t-5.)*.55);
+float su=clamp(y/YT,0.,1.),giu=clamp((y-YT)/(1.-YT),0.,1.);
+float forma=y<YT?1.14-.70*pow(su,2.7):.44+.40*(1.-exp(-giu*3.1));
+float aperta=ap*mix(1.+.08*sin(y*2.6),forma,lega);
+float E=mix(.535,aperta,o)+(.016*sin(t*1.7+y*3.+sd)*y+.03*mv*y*y)*quiete*(1.-.85*lega);
+float d=max(0.,s-E)/.07,sh=.40*exp(-d*2.2)*(1.-smoothstep(2.,3.,d)),tela=1.-smoothstep(-1.2/r.x,1.2/r.x,s-E);
+if(tela<=0.){gl_FragColor=vec4(0.,0.,0.,sh);return;}
+float u=min(s/E,1.),nodo=lega*exp(-qd((y-YT)/.13));
+// pieghe: larghe e irregolari, creste tonde e solchi netti
+float w=u*nf+.95*ns(u*3.7+sd)+.10*sin(y*2.4+u*9.+sd)*(1.-o*.5)+.05*sin(t*1.1+y*4.+u*6.)*quiete;
+float fw=fract(w),c=clamp(sin(3.14159*fw),0.,1.),cresta=pow(c,.65),solco=pow(1.-c,2.6),lato=cos(3.14159*fw);
+float pr=mix(.50,1.,o)*mix(.75,1.1,h1(floor(w)*1.7+sd))*(1.-.30*nodo);
+vec3 base=vec3(.935,.905,.85),luce=vec3(1.,.83,.58);
+vec3 col=base*(.80+.20*cresta-.44*solco*pr+.075*lato*pr*(1.-2.*L));
+col*=1.-.10*smoothstep(.55,1.,u)*o*(1.-cresta);
+col+=(h1(floor(gl_FragCoord.x)*.37+floor(gl_FragCoord.y*.5)*.013)-.5)*.018+(h1(floor(gl_FragCoord.y)*.71)-.5)*.010;
+col*=1.-.24*smoothstep(.10,0.,y)-.12*smoothstep(.70,1.,y);
+// luce che passa da dietro, poi resta sul bordo verso il sole
+float giorno=smoothstep(0.,2.4,t);
+vec2 q=(p-vec2(.62,.72))*vec2(r.x/r.y,1.);float dietro=exp(-dot(q,q)*3.2)*(1.-o*.8);
+col=mix(col*vec3(.23,.27,.36),col*vec3(.94,.93,.92),giorno);
+col+=luce*giorno*(dietro*(.10+.26*cresta)*.9+.16*o*smoothstep(.55,1.,u)*exp(-qd((y-.26)*2.4))*mix(1.,.45,L));
+col+=smoothstep(.955,.965,u)*.05-smoothstep(.988,1.,u)*.12;
+// corda a due giri
+float corda=smoothstep(3.9,4.9,t),sp=max(.0046,2.4/r.y),yr=YT+.012*(1.-qd(2.*u-1.));
+float g1=abs(y-yr)/sp,g2=abs(y-yr-sp*2.1)/sp,m=max(1.-smoothstep(.72,1.05,g1),1.-smoothstep(.72,1.05,g2))*corda;
+float trama=.5+.5*sin((s*r.x*1.1+(y-yr)*r.y*1.5)*6.28318/(sp*r.y*2.4));
+col*=1.-.34*corda*exp(-qd((y-yr-sp*4.2)/(sp*2.2)));
+col=mix(col,mix(vec3(.60,.50,.37),vec3(.93,.86,.72),trama)*(1.08-.38*min(g1,g2)),m);
+gl_FragColor=mix(vec4(0.,0.,0.,sh),vec4(col,1.),tela);}`;
+const S=(k,x)=>{const h=gl.createShader(k);gl.shaderSource(h,x);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));return h};
+let ur,ut,ua,un,id=0,ora=99,prima=0,lenti=0,scala=1;
+const prepara=()=>{const P=gl.createProgram();gl.attachShader(P,S(gl.VERTEX_SHADER,V));gl.attachShader(P,S(gl.FRAGMENT_SHADER,F));gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw Error('link');
+gl.useProgram(P);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const A=gl.getAttribLocation(P,'a');gl.enableVertexAttribArray(A);gl.vertexAttribPointer(A,2,gl.FLOAT,false,0,0);
+[ur,ut,ua,un]=['r','t','ap','nf'].map(n=>gl.getUniformLocation(P,n))};
+try{prepara()}catch(e){console.warn(e);return null}
+const misura=()=>{const d=Math.min(devicePixelRatio||1,1.5)*scala;c.width=c.clientWidth*d;c.height=c.clientHeight*d;gl.viewport(0,0,c.width,c.height)};
+const disegna=t=>{ora=t;const w=c.clientWidth;gl.uniform2f(ur,c.width,c.height);gl.uniform1f(ut,t);gl.uniform1f(ua,w<700?.135:w<1000?.17:.2);gl.uniform1f(un,w<700?4.2:7);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)};
+// Se un fotogramma arriva tardi il movimento rallenta un attimo, ma non salta mai in avanti.
+const passo=n=>{const dt=n-prima;prima=n;if(dt>24&&ora>.1&&++lenti>4&&scala>.7){scala*=.7;lenti=0;misura()}disegna(ora+Math.min(dt,34)/1000*1.55);if(ora<12)id=requestAnimationFrame(passo)};
+const rifai=()=>{if(alba.classList.contains('m1')){misura();disegna(ora)}};
+addEventListener('resize',rifai);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ora>=12)rifai()});
+c.addEventListener('webglcontextlost',e=>{e.preventDefault();cancelAnimationFrame(id);alba.classList.add('persa');alba.classList.remove('fermo')});c.addEventListener('webglcontextrestored',()=>{try{prepara();misura();disegna(99);alba.classList.remove('persa')}catch{}});
+return{pronta(){misura();disegna(0)},parti(){cancelAnimationFrame(id);misura();disegna(0);prima=performance.now();id=requestAnimationFrame(passo)},fine(){misura();disegna(99)},a(t){cancelAnimationFrame(id);misura();disegna(t)}}})();
+if(!lino)alba.classList.replace('m1','m2');else quieto?lino.fine():lino.pronta();
+if(!quieto){
+const risveglia=()=>{alba.classList.remove('fermo');lino?.parti()};
+// Si parte quando foto e caratteri sono pronti e il telefono è libero.
+const calmo=()=>new Promise(k=>{let a=performance.now(),b=0,z=a;const f=n=>{b=n-a<24?b+1:0;a=n;b>8||n-z>1500?k():requestAnimationFrame(f)};requestAnimationFrame(f)});
+const carico=Promise.all([...[...alba.querySelectorAll('img')].map(i=>i.decode().catch(()=>{})),document.fonts?.ready,new Promise(k=>document.readyState==='complete'?k():addEventListener('load',k,{once:true}))]);
+Promise.race([carico,new Promise(k=>setTimeout(k,4000))]).then(calmo).then(function via(){if(document.hidden)document.addEventListener('visibilitychange',via,{once:true});else risveglia()})}
+window.tendaProva=lino;
+// Le foto sotto si caricano dopo l'apertura, o appena si scorre.
+window.caricaFoto=()=>document.querySelectorAll('img[data-src]').forEach(i=>{i.src=i.dataset.src;i.removeAttribute('data-src')});
+setTimeout(caricaFoto,quieto?0:7000);addEventListener('scroll',caricaFoto,{once:true,passive:true});
+}
+</script>
+<script>
+// DATI DELLA CASA
+// Per cambiare un prezzo cambia solo il numero e salva. Non togliere virgole, virgolette e parentesi.
+
+window.CASA = {
+
+  // Prezzo di una notte per 2 ospiti: [minimo, massimo]. Se è uno solo, scrivilo due volte.
+  // Per chiudere un mese togli la sua riga.
+  mesi: {
+    aprile:    [70, 75],
+    maggio:    [80, 80],
+    giugno:    [90, 90],
+    luglio:    [110, 110],
+    agosto:    [130, 150],
+    settembre: [100, 110],
+    ottobre:   [70, 80]
+  },
+
+  // Giorni già occupati: ["arrivo", "partenza"] nel formato anno-mese-giorno.
+  // Esempio:  ["2027-08-07", "2027-08-14"],
+  occupati: [
+  ],
+
+  ospitiInclusi: 2,
+  ospitiMassimi: 4,          // DA CONFERMARE con i proprietari
+  ospiteInPiu: 10,           // euro per ogni persona oltre le prime 2
+  ospiteInPiuOgni: "",       // DA CONFERMARE: scrivi "notte" oppure "soggiorno"
+
+  pulizie: 60,               // euro, una volta sola
+  tassaSoggiorno: 2,         // euro a persona a notte
+  biancheria: 15,            // euro a persona, facoltativa
+  scontoSettimana: 10,       // per cento, da 7 notti in su
+  nottiMinime: 3,
+  nottiMassime: 28,
+  cauzione: 100,
+
+  contatti: [
+    { nome: "Proprietario", telefono: "+39 000 000 0000" }
+  ],
+  email: "info@esempio.it",
+  cin: "DI ESEMPIO"
+};
+</script>
+<script>
+// SITO: lingua, prezzi, calendario, messaggio, foto.
+if(!window.CASA){console.error('Il file dati.js non si legge: controlla virgole, virgolette e parentesi.');document.getElementById('piano').textContent='Per prezzi e date scrivi a info@esempio.it';for(const i of['mesi','extra','barraPrezzo'])document.getElementById(i).textContent=''}
+else{
+const $=i=>document.getElementById(i),casa=window.CASA,G=864e5;
+const robot=/bot|crawl|spider|lighthouse|preview/i.test(navigator.userAgent),forzata=document.documentElement.dataset.lingua;
+let lingua=forzata||(robot||/^it/i.test(navigator.language||'it')?'it':'en');
+try{lingua=forzata||localStorage.getItem('lingua')||lingua}catch{}
+const d2=(it,en)=>lingua==='en'?en:it,loc=()=>d2('it-IT','en-GB');
+
+// ---------- parole e numeri
+const MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const mese=m=>d2(MESI[m],MONTHS[m]),Mese=m=>mese(m)[0].toUpperCase()+mese(m).slice(1);
+const cifra=c=>(c/100).toLocaleString(loc(),{minimumFractionDigits:c%100?2:0,maximumFractionDigits:2});
+const euro=(a,b=a)=>{const x=a===b?cifra(a):cifra(a)+'–'+cifra(b);return d2(x+'\u00a0€','€'+x)};
+const notti=n=>d2(n===1?'1 notte':n+' notti',n===1?'1 night':n+' nights');
+const data=(z,o)=>new Date(z).toLocaleDateString(loc(),{timeZone:'UTC',...o});
+const breve=z=>data(z,{weekday:'short',day:'numeric',month:'short'}),lunga=z=>data(z,{weekday:'long',day:'numeric',month:'long'});
+const nodo=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const coppia=(k,v,forte)=>{const d=nodo('div'),n=nodo('dt'),x=nodo('dd',forte?'cifra':'',v);k.split(/(\S*\d–\d\S*)/).forEach((t,i)=>n.append(i%2?nodo('span','intero',t):t));d.append(n,x);return d};
+
+// ---------- prezzi e disponibilità
+const P={};for(const[n,v]of Object.entries(casa.mesi)){const m=MESI.indexOf(n.trim().toLowerCase());if(m>=0)P[m]=[+v[0],+v[1]]}
+const aperti=Object.keys(P).map(Number).sort((a,b)=>a-b);
+const daTesto=s=>{const[y,m,g]=s.split('-').map(Number);return Date.UTC(y,m-1,g)};
+const presi=(casa.occupati||[]).map(([a,p])=>[daTesto(a),daTesto(p)]);
+const oggi=(()=>{const n=new Date();return Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())})();
+const occupato=z=>presi.some(([a,p])=>z>=a&&z<p),libera=z=>z>=oggi&&!!P[new Date(z).getUTCMonth()]&&!occupato(z);
+const min=casa.nottiMinime,max=casa.nottiMassime;
+const elenco=[];{const d=new Date(oggi);for(let k=0;k<=12;k++){const z=Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+k,1);if(P[new Date(z).getUTCMonth()])elenco.push(z)}}
+const S={a:null,p:null,n:casa.ospitiInclusi,b:false,i:0};
+const arrivoOk=z=>{for(let k=0;k<min;k++)if(!libera(z+k*G))return false;return true};
+const partenzaOk=z=>{if(S.a===null)return false;const k=(z-S.a)/G;if(k<min||k>max)return false;for(let x=S.a;x<z;x+=G)if(!libera(x))return false;return true};
+
+// si apre sul primo mese dove ci sta un soggiorno
+{const k=elenco.findIndex(v=>{for(let g=0,m=new Date(v).getUTCMonth();new Date(v+g*G).getUTCMonth()===m;g++)if(arrivoOk(v+g*G))return true});if(k>0)S.i=k}
+
+// ---------- conto, voce per voce (tutto in centesimi)
+const conto=()=>{const k=(S.p-S.a)/G,per=new Map(),R=[];let lo=0,hi=0,da=false;
+ for(let z=S.a;z<S.p;z+=G){const m=new Date(z).getUTCMonth();per.set(m,(per.get(m)||0)+1)}
+ for(const[m,q]of per){const[a,b]=P[m].map(v=>Math.round(v*100));lo+=a*q;hi+=b*q;R.push([d2(`${notti(q)} di ${mese(m)} a ${euro(a,b)}`,`${notti(q)} in ${mese(m)} at ${euro(a,b)}`),euro(a*q,b*q)])}
+ if(k>=7&&casa.scontoSettimana){const c=casa.scontoSettimana,a=Math.round(lo*c/100),b=Math.round(hi*c/100);lo-=a;hi-=b;R.push([d2('Sconto per la settimana','Weekly discount'),a===b?'−'+euro(a):`−${c}%`])}
+ const piu=(t,c)=>{lo+=c;hi+=c;R.push([t,euro(c)])},x=S.n-casa.ospitiInclusi;
+ if(x>0){const c=x*casa.ospiteInPiu*100*(casa.ospiteInPiuOgni==='notte'?k:1),t=d2(x===1?'1 persona in più':x+' persone in più',x===1?'1 extra guest':x+' extra guests');if(casa.ospiteInPiuOgni)piu(t,c);else{da=true;lo+=c;R.push([t,d2('da ','from ')+euro(c)])}}
+ piu(d2('Pulizie finali','Final cleaning'),casa.pulizie*100);
+ piu(d2(`Tassa di soggiorno, ${S.n} × ${notti(k)}`,`Tourist tax, ${S.n} × ${notti(k)}`),Math.round(casa.tassaSoggiorno*100)*S.n*k);
+ if(S.b)piu(d2(`Biancheria per ${S.n}`,`Linen for ${S.n}`),casa.biancheria*100*S.n);
+ return{k,R,da,lo,hi,tot:da?d2('da ','from ')+euro(lo):euro(lo,hi)}};
+
+// ---------- calendario
+const cal=$('cal'),larghi=['(min-width:1200px)','(min-width:700px) and (max-width:1000px)'].map(q=>matchMedia(q)),quanti=()=>Math.min(elenco.length,larghi.some(q=>q.matches)?2:1);
+let fuoco=null;
+const disegnaMese=z0=>{const d=new Date(z0),y=d.getUTCFullYear(),m=d.getUTCMonth(),n=new Date(Date.UTC(y,m+1,0)).getUTCDate(),v=(d.getUTCDay()+6)%7,cerco=S.a!==null&&S.p===null;
+ let h=`<div class="mese"><h3>${Mese(m)} <span>${y}</span></h3><p><span class="cifra">${euro(P[m][0]*100,P[m][1]*100)}</span> ${d2('a notte','per night')}</p><div class="sett nomi" aria-hidden="true">${d2('L M M G V S D','M T W T F S S').split(' ').map(x=>`<span>${x}</span>`).join('')}</div><div class="sett" role="group" aria-label="${Mese(m)} ${y}">${'<span></span>'.repeat(v)}`;
+ for(let g=1;g<=n;g++){const z=Date.UTC(y,m,g),scelto=z===S.a||z===S.p,ok=scelto||(cerco&&z>S.a?partenzaOk(z):arrivoOk(z));
+  const c=['g',occupato(z)&&'occ',S.a===z&&(S.p===null?'sola':'da'),S.p===z&&'fin',S.p!==null&&z>S.a&&z<S.p&&'tra'].filter(Boolean).join(' ');
+  h+=`<button type="button" class="${c}" data-g="${z}" tabindex="${z===fuoco?0:-1}"${ok?'':' aria-disabled="true"'}${scelto?' aria-pressed="true"':''} aria-label="${lunga(z)}${z===S.a?d2(', arrivo',', check-in'):z===S.p?d2(', partenza',', check-out'):occupato(z)?d2(', occupato',', taken'):''}"><i>${g}</i></button>`}
+ return h+'</div></div>'};
+const avviso=t=>{$('avviso').textContent=t};
+const calendario=()=>{const q=quanti(),cerco=S.a!==null&&S.p===null;S.i=Math.max(0,Math.min(S.i,elenco.length-q));const vista=elenco.slice(S.i,S.i+q);
+ const dentro=z=>z!==null&&vista.some(v=>{const a=new Date(v),b=new Date(z);return a.getUTCMonth()===b.getUTCMonth()&&a.getUTCFullYear()===b.getUTCFullYear()});
+ if(!dentro(fuoco)){fuoco=null;for(const v of vista){const n=new Date(Date.UTC(new Date(v).getUTCFullYear(),new Date(v).getUTCMonth()+1,0)).getUTCDate();for(let g=0;g<n&&fuoco===null;g++)if(arrivoOk(v+g*G))fuoco=v+g*G}fuoco??=vista[0]}
+ const attivo=cal.contains(document.activeElement)?document.activeElement.dataset.g:null;
+ $('griglie').innerHTML=vista.map(disegnaMese).join('');if(attivo)$('griglie').querySelector(`[data-g="${attivo}"]`)?.focus({preventScroll:true});
+ $('prima').disabled=S.i<=0;$('dopo').disabled=S.i>=elenco.length-q;$('prima').setAttribute('aria-label',d2('Mese precedente','Previous month'));$('dopo').setAttribute('aria-label',d2('Mese successivo','Next month'));
+ const t=(nome,z,ora,vuoto)=>{const e=nodo('div',ora?'ora':'',nome);e.append(nodo('b','',z===null?vuoto:breve(z)));return e};
+ $('tappe').replaceChildren(t(d2('Arrivo','Check-in'),S.a,S.a===null,d2('Scegli il giorno','Pick a day')),t(d2('Partenza','Check-out'),S.p,cerco,cerco?d2('Scegli il giorno','Pick a day'):d2('Dopo l\'arrivo','After check-in')));
+ $('calNota').textContent=presi.length?d2('I giorni barrati sono già occupati. La conferma te la dà il proprietario.','Crossed-out days are taken. The owner will confirm.'):d2('Qui vedi i prezzi. Se la casa è libera in quei giorni te lo dice il proprietario.','Here you see the prices. The owner will tell you if the studio is free on those days.')};
+
+const riepilogo=()=>{const c=S.p!==null?conto():null,s=$('somma');s.replaceChildren();
+ $('quanti').textContent=S.n;$('meno').disabled=S.n<=1;$('piu').disabled=S.n>=casa.ospitiMassimi;$('meno').setAttribute('aria-label',d2('Una persona in meno','One guest fewer'));$('piu').setAttribute('aria-label',d2('Una persona in più','One more guest'));
+ $('biancheria').checked=S.b;$('biancheriaNota').textContent=d2(`${euro(casa.biancheria*100)} a persona, se ti serve`,`${euro(casa.biancheria*100)} per person, if you need it`);
+ if(c){const dl=nodo('dl','righe');c.R.forEach(([k,v])=>dl.append(coppia(k,v)));const t=nodo('p','totale',d2('Totale stimato','Estimated total'));t.append(nodo('b','cifra',c.tot));
+  s.append(dl,t,nodo('p','piccolo',d2(`Il prezzo finale te lo conferma il proprietario.${c.da?' Il supplemento per gli ospiti in più è da concordare.':''} La cauzione di ${euro(casa.cauzione*100)} è a parte e ti torna indietro.`,`The owner will confirm the final price.${c.da?' The supplement for extra guests is to be agreed.':''} The ${euro(casa.cauzione*100)} deposit is separate and you get it back.`)))}
+ else{const p=nodo('p','',S.a===null?d2('Scegli le date sul calendario: qui vedi quanto spendi, voce per voce.','Pick your dates on the calendar and see the cost here, line by line.'):d2('Ora scegli il giorno di partenza.','Now pick your check-out day.'));p.style.paddingTop='14px';s.append(p)}
+ const nome=$('nome').value.trim(),chi=d2(S.n===1?'1 persona':S.n+' persone',S.n===1?'1 person':S.n+' people');
+ const testo=(c?d2(`Buongiorno! Vorrei sapere se Onda Azzurra è libero da ${lunga(S.a)} a ${lunga(S.p)} ${new Date(S.p).getUTCFullYear()} (${notti(c.k)}), per ${chi}${S.b?', con la biancheria':''}. Sul sito la stima ${c.da?'parte ':'è di '}${c.tot}.\nGrazie${nome?', '+nome:'!'}`,`Hello! Is Onda Azzurra available from ${lunga(S.a)} to ${lunga(S.p)} ${new Date(S.p).getUTCFullYear()} (${notti(c.k)}), for ${chi}${S.b?', with linen':''}? The estimate on the website ${c.da?'starts ':'is '}${c.tot}.\nThank you${nome?', '+nome:'!'}`)
+  :d2(`Buongiorno! Vorrei qualche informazione su Onda Azzurra, per ${chi}.\nGrazie${nome?', '+nome:'!'}`,`Hello! I would like some information about Onda Azzurra, for ${chi}.\nThank you${nome?', '+nome:'!'}`)).replace(/\u00a0/g,' ');
+ $('testo').textContent=testo;
+ document.querySelectorAll('[data-wa]').forEach(a=>{a.href=`https://wa.me/${a.dataset.wa}?text=${encodeURIComponent(testo)}`});
+ $('posta').href=`mailto:${casa.email}?subject=${encodeURIComponent('Onda Azzurra')}&body=${encodeURIComponent(testo)}`;
+ $('barraPrezzo').textContent=c?c.tot:d2('da ','from ')+euro(Math.min(...aperti.map(m=>P[m][0]))*100);
+ $('barraNota').textContent=c?d2(`stima per ${notti(c.k)}`,`estimate, ${notti(c.k)}`):d2(`a notte, in ${casa.ospitiInclusi}`,`per night, for ${casa.ospitiInclusi}`)};
+const aggiorna=()=>{calendario();riepilogo()};
+
+const tocca=z=>{fuoco=z;avviso('');const cerco=S.a!==null&&S.p===null;
+ if(cerco&&z===S.a)S.a=null;
+ else if(cerco&&z>S.a){if(partenzaOk(z)){S.p=z}else{const k=(z-S.a)/G;avviso(k<min?d2(`Il soggiorno minimo è di ${notti(min)}: puoi partire da ${lunga(S.a+min*G)}.`,`The minimum stay is ${notti(min)}: you can leave from ${lunga(S.a+min*G)}.`):k>max?d2(`Si può restare al massimo ${notti(max)}.`,`The maximum stay is ${notti(max)}.`):d2('In mezzo ci sono giorni occupati: scegli una partenza prima, o cambia arrivo.','Some days in between are taken: choose an earlier check-out or another check-in.'))}}
+ else if(arrivoOk(z)){S.a=z;S.p=null;const u=new Date(S.a+min*G);if(quanti()===1&&u.getUTCMonth()!==new Date(z).getUTCMonth())avviso(d2('Per la partenza passa al mese dopo con la freccia.','Use the arrow to go to the next month for check-out.'))}
+ else avviso(z<oggi?d2('Questo giorno è già passato.','This day has passed.'):occupato(z)?d2('Questo giorno è già occupato.','This day is taken.'):d2(`Da qui non ci stanno ${notti(min)}: scrivici e vediamo insieme.`,`${notti(min)} don't fit from here: write to us and we'll see.`));
+ aggiorna();
+ if(S.p!==null&&cerco&&matchMedia('(max-width:1000px)').matches)setTimeout(()=>$('conto').scrollIntoView({block:'start'}),350)};
+$('griglie').addEventListener('click',e=>{const b=e.target.closest('.g');if(b)tocca(+b.dataset.g)});
+const vai=z=>{const d=new Date(z),k=elenco.indexOf(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),1)),q=quanti();if(k<0)return;if(k<S.i)S.i=k;else if(k>=S.i+q)S.i=k-q+1;fuoco=z;calendario();$('griglie').querySelector(`[data-g="${z}"]`)?.focus()};
+$('griglie').addEventListener('keydown',e=>{const b=e.target.closest('.g'),k={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key];if(b&&k){e.preventDefault();vai(+b.dataset.g+k*G)}});
+$('griglie').addEventListener('pointerover',e=>{if(e.pointerType!=='mouse'||S.a===null||S.p!==null)return;const b=e.target.closest('.g'),z=b?+b.dataset.g:0,ok=z&&partenzaOk(z);$('griglie').querySelectorAll('.g').forEach(x=>{const g=+x.dataset.g;x.classList.toggle('tra',!!ok&&g>S.a&&g<z)})});
+$('griglie').addEventListener('pointerleave',()=>{if(S.p===null)$('griglie').querySelectorAll('.tra').forEach(x=>x.classList.remove('tra'))});
+const sposta=n=>{S.i+=n;avviso('');calendario()};$('prima').addEventListener('click',()=>sposta(-1));$('dopo').addEventListener('click',()=>sposta(1));
+let sx=0,sy=0;$('griglie').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});$('griglie').addEventListener('touchend',e=>{const t=e.changedTouches[0],x=t.clientX-sx,y=t.clientY-sy;if(Math.abs(x)>60&&Math.abs(x)>2*Math.abs(y)){const n=x<0?1:-1;if(n<0?S.i>0:S.i<elenco.length-quanti())sposta(n)}},{passive:true});
+larghi.forEach(q=>q.addEventListener('change',calendario));
+$('meno').addEventListener('click',()=>{S.n--;riepilogo()});$('piu').addEventListener('click',()=>{S.n++;riepilogo()});$('biancheria').addEventListener('change',e=>{S.b=e.target.checked;riepilogo()});$('nome').addEventListener('input',riepilogo);
+$('copia').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('testo').textContent);$('esito').textContent=d2('Copiato: incollalo dove vuoi.','Copied: paste it wherever you like.')}catch{$('esito').textContent=d2('Non riesco a copiarlo: tieni premuto sul testo per selezionarlo.','Could not copy: press and hold the text to select it.')}});
+$('mesi').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=elenco.findIndex(z=>new Date(z).getUTCMonth()===+b.dataset.m);if(k>=0){S.i=k;calendario()}$('scrivi').scrollIntoView()});
+
+// ---------- parti scritte dai dati
+const numero=t=>t.replace(/\D/g,'');
+const fisse=()=>{const alto=Math.max(...aperti.map(m=>P[m][1])),inn=aperti.length?d2(`prezzi da ${mese(aperti[0])} a ${mese(aperti[aperti.length-1])}`,`prices from ${mese(aperti[0])} to ${mese(aperti[aperti.length-1])}`):'';
+ const F={durata:d2(`Da ${min} a ${max} notti`,`From ${min} to ${max} nights`),stagione:inn,minimo:d2(`Per ${casa.ospitiInclusi} ospiti, con un soggiorno di almeno ${notti(min)}.`,`For ${casa.ospitiInclusi} guests, with a stay of at least ${notti(min)}.`),sconto:d2(`${casa.scontoSettimana}% in meno`,`${casa.scontoSettimana}% off`),cauzione:d2(`Cauzione di ${euro(casa.cauzione*100)}, restituita a fine soggiorno.`,`${euro(casa.cauzione*100)} security deposit, returned at the end of your stay.`),massimo:d2(`Si può restare fino a ${notti(max)}. Durante il soggiorno non ci sono pulizie né cambio lenzuola.`,`You can stay up to ${notti(max)}. There is no cleaning or linen change during your stay.`)};
+ document.querySelectorAll('[data-f]').forEach(e=>{e.textContent=F[e.dataset.f]});
+ $('mesi').replaceChildren(...aperti.map(m=>{const l=nodo('li',P[m][1]===alto?'top':''),b=nodo('button'),i=nodo('i');b.type='button';b.dataset.m=m;i.style.width=P[m][1]/alto*100+'%';b.append(nodo('span','',Mese(m)),i,nodo('b','cifra',euro(P[m][0]*100,P[m][1]*100)));l.append(b);return l}));
+ const ogni=casa.ospiteInPiuOgni;
+ $('extra').replaceChildren(coppia(d2('Pulizie finali','Final cleaning'),euro(casa.pulizie*100),1),coppia(d2('Tassa di soggiorno','Tourist tax'),d2(`${euro(casa.tassaSoggiorno*100)} a persona a notte`,`${euro(casa.tassaSoggiorno*100)} per person per night`),1),coppia(d2('Ogni persona in più','Each extra guest'),euro(casa.ospiteInPiu*100)+(ogni==='notte'?d2(' a notte',' per night'):''),1),coppia(d2('Biancheria, se la vuoi','Linen, if you want it'),d2(`${euro(casa.biancheria*100)} a persona`,`${euro(casa.biancheria*100)} per person`),1));
+ $('wapp').replaceChildren(...casa.contatti.map(c=>{const a=nodo('a','btn',c.nome);a.dataset.wa=numero(c.telefono);a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',d2(`WhatsApp a ${c.nome}`,`WhatsApp to ${c.nome}`));return a}));
+ $('persone').replaceChildren(...casa.contatti.map(c=>{const d=nodo('div','persona'),t=nodo('a','',c.telefono),w=nodo('a','link','WhatsApp');t.href='tel:+'+numero(c.telefono);w.dataset.wa=numero(c.telefono);w.target='_blank';w.rel='noopener';d.append(nodo('b','',c.nome),t,w);return d}),(()=>{const d=nodo('div','persona'),a=nodo('a','link',casa.email);a.href='mailto:'+casa.email;d.append(nodo('b','',d2('Email','Email')),a);return d})());
+ $('cin').textContent='CIN '+casa.cin};
+
+
+// ---------- lingua: ogni testo italiano ha qui la sua versione inglese
+const EN={
+"La casa": "The studio",
+"Il mare": "The sea",
+"Prezzi": "Prices",
+"Le stanze": "The rooms",
+"Una giornata qui": "A day here",
+"Calendario": "Calendar",
+"Scegli le date": "Choose your dates",
+"Un monolocale a picco sul mare della Sardegna.": "A studio right above the sea in Sardinia.",
+"La prima cosa che vedi è il mare": "The first thing you see is the sea",
+"Non serve nemmeno alzarsi. Dal letto lo sguardo passa la porta finestra, il balcone, la baia, e si ferma sulle colline dall'altra parte. Poi viene il caffè, fuori, al tavolino azzurro.": "You don't even have to get up. From the bed you look past the French window, the balcony and the bay to the hills on the other side. Then comes coffee, outside, at the little blue table.",
+"È un monolocale semplice e allegro, dentro un residence a picco sul mare. Se cerchi pace e non il lusso, sei nel posto giusto.": "It is a simple, cheerful studio, in a residence perched above the sea. If you want peace rather than luxury, this is the place.",
+"Monolocale": "Studio",
+"con la zona notte dietro una porta scorrevole": "with the bed behind a sliding door",
+"Balcone sul mare": "Balcony over the sea",
+"con tavolino e due sedie": "with a small table and two chairs",
+"Spiaggetta e piscina": "Little beach and pool",
+"nel residence, la piscina d'estate": "in the residence, the pool in summer",
+"Una casa piena di pesci": "A home full of fish",
+"Nuotano sulle porte, sulle mensole, perfino in cucina. Tutto il resto è bianco, azzurro e legno chiaro, con il sole che entra e disegna le righe sul divano.": "They swim across the doors, the shelves, even the kitchen. Everything else is white, blue and pale wood, with the sun drawing stripes on the sofa.",
+"Il soggiorno": "The living area",
+"Divano, tavolo che si apre e il mare in fondo alla stanza.": "A sofa, a folding table and the sea at the end of the room.",
+"La porta dell'acquario": "The aquarium door",
+"Scorre e separa la zona notte dal soggiorno.": "It slides to separate the bed from the living area.",
+"La zona notte": "The sleeping area",
+"Letto matrimoniale e ventilatore a pale color mare.": "A double bed and a sea-coloured ceiling fan.",
+"L'angolo del pomeriggio": "The afternoon corner",
+"Per un libro, una pennica o tutte e due.": "For a book, a nap, or both.",
+"La cucina": "The kitchen",
+"Microonde e le basi già pronte: sale, zucchero, caffè.": "A microwave and the basics ready for you: salt, sugar, coffee.",
+"Il bagno": "The bathroom",
+"Specchio tondo e pesciolini anche qui.": "A round mirror, and little fish here too.",
+"L'armadio": "The wardrobe",
+"Mensole e grucce, per disfare davvero la valigia.": "Shelves and hangers, so you can really unpack.",
+"Quello che trovi": "What you will find",
+"Balcone vista mare": "Sea-view balcony",
+"Wi-Fi": "Wi-Fi",
+"Parcheggio": "Parking",
+"Aria condizionata": "Air conditioning",
+"Ventilatore a pale": "Ceiling fan",
+"TV": "TV",
+"Microonde": "Microwave",
+"Ombrellone e 2 lettini": "Parasol and 2 sunbeds",
+"Biancheria su richiesta": "Linen on request",
+"Non si fuma in casa": "No smoking indoors",
+"La spiaggetta, la piscina, e poi tutto il resto": "The little beach, the pool, and then everything else",
+"Sotto le agavi e le buganvillee c'è la spiaggetta di ciottoli del residence: l'ombrellone e i due lettini li trovi già in casa. Poco più su, la piscina a sfioro guarda l'orizzonte.": "Below the agaves and bougainvillea lies the residence's little pebble beach: a parasol and two sunbeds are waiting in the studio. Just above, the infinity pool faces the horizon.",
+"Piscina, bar e market sono aperti durante la stagione estiva.": "The pool, bar and mini-market are open during the summer season.",
+"Il residence, visto dalla spiaggetta": "The residence, seen from the little beach",
+"La piscina davanti all'orizzonte": "The pool in front of the horizon",
+"Sassi in equilibrio, sotto casa": "Balancing stones, just below",
+"Le spiagge vicine": "Nearby beaches",
+"A pochi minuti di auto, per i giorni in cui non hai voglia di decidere.": "A few minutes by car, for the days when you don't feel like deciding.",
+"A circa 20 minuti: sabbia chiara e un isolotto davanti, che sembra messo lì apposta.": "About 20 minutes away: pale sand and a small island in front, as if someone had placed it there.",
+"A circa 20 minuti: il nome dice già tutto, sabbie bianche.": "About 20 minutes away: the name says it all, white sands.",
+"Quanto costa una notte": "Price per night",
+"Scegli un mese per aprirlo sul calendario.": "Pick a month to open it on the calendar.",
+"se resti almeno una settimana.": "when you stay a week or more.",
+"Una giornata senza programma": "A day without a plan",
+"La luce": "The light",
+"Entra piano dalle tende. Puoi alzarti o fare finta di niente.": "It slips in through the curtains. Get up, or pretend you didn't notice.",
+"Il primo bagno": "The first swim",
+"Quando l'acqua è ancora ferma e la spiaggetta è quasi tua.": "While the water is still calm and the little beach is almost yours.",
+"L'ombra": "The shade",
+"Pranzo leggero, tende tirate e silenzio.": "A light lunch, drawn curtains and silence.",
+"Il balcone": "The balcony",
+"Due sedie, qualcosa di fresco e il sole che scende dietro le colline.": "Two chairs, something cool, and the sun going down behind the hills.",
+"E la sera il cielo": "And in the evening the sky",
+"finisce in piscina": "ends up in the pool",
+"Quando vuoi svegliarti qui?": "When would you like to wake up here?",
+"Scegli il giorno di arrivo e poi quello di partenza. Il conto si fa da solo e il messaggio è già scritto.": "Pick your check-in day, then your check-out day. The cost adds up by itself and the message is ready to send.",
+"Il tuo soggiorno": "Your stay",
+"Persone": "Guests",
+"Biancheria": "Linen",
+"Il tuo nome, se vuoi": "Your name, if you like",
+"Mandalo su WhatsApp a": "Send it on WhatsApp to",
+"Copia il messaggio": "Copy the message",
+"Scrivi un'email": "Write an email",
+"Per prenotare": "How to book",
+"Acconto del 30% alla prenotazione, saldo almeno 2 settimane prima dell'arrivo.": "30% deposit when booking, balance at least 2 weeks before arrival.",
+"Si firma un contratto di locazione e ricevi una ricevuta. Non emettiamo fattura.": "You sign a rental contract and get a receipt. We cannot issue invoices.",
+"Dove siamo": "Where we are",
+"Apri la mappa": "Open the map",
+"Chi ti risponde": "Who will answer you",
+"Buonanotte dal balcone": "Good night from the balcony",
+"Domani, di nuovo il mare.": "Tomorrow, the sea again.",
+"Onda Azzurra, sito di esempio. Contatti e disponibilità sono inventati.":"Onda Azzurra, sample website. Contacts and availability are made up.","Sito creato da StudioSitiWeb":"Website by StudioSitiWeb",
+"Locazione turistica non imprenditoriale": "Private holiday rental (non-professional)",
+"Questo sito non usa cookie.": "This website does not use cookies.",
+"Indietro": "Back",
+"Chiudi": "Close",
+"Avanti": "Next",
+"Il balcone con tavolino e sedie, il mare della baia e il sole basso sulle colline": "The balcony with a table and chairs, the bay and the low sun over the hills",
+"Il mare visto dal letto, oltre la porta finestra e il balcone": "The sea seen from the bed, past the French window and the balcony",
+"Il soggiorno con il divano a righe, il tavolo bianco e la porta aperta sul balcone": "The living area with a striped sofa, white table and the door open to the balcony",
+"La porta scorrevole dipinta con pesci, coralli e granchi": "The sliding door decorated with fish, coral and crabs",
+"La camera con letto matrimoniale verde acqua e ventilatore a pale": "The bed with an aqua cover and a ceiling fan",
+"Il divano a righe blu e sabbia con cassettone sotto": "The blue and sand striped sofa with a drawer below",
+"La cucina blu con quattro piastre e lavello": "The blue kitchen with four hobs and a sink",
+"Il bagno con specchio tondo, lavabo e pesciolini sulle piastrelle": "The bathroom with a round mirror, basin and little fish on the tiles",
+"L'armadio a giorno con mensole e grucce": "The open wardrobe with shelves and hangers",
+"Aperitivo sul balcone: calici di vino e un tagliere davanti al mare": "Aperitif on the balcony: glasses of wine and a platter facing the sea",
+"La cala vista dal giardino: acqua turchese, spiaggia, agavi e buganvillee": "The cove seen from the garden: turquoise water, beach, agaves and bougainvillea",
+"Il residence a picco sul mare, visto dalla spiaggetta di ciottoli": "The residence perched above the sea, seen from the little pebble beach",
+"La grande piscina affacciata sul mare, con un isolotto all'orizzonte": "The large pool facing the sea, with a small island on the horizon",
+"Torri di sassi in equilibrio sulla spiaggetta, con il mare dietro": "Towers of balancing stones on the little beach, with the sea behind",
+"Il sole basso dietro le colline, riflesso nella piscina davanti al mare": "The low sun behind the hills, reflected in the pool by the sea",
+"La baia dal balcone dopo il tramonto, con la piscina illuminata": "The bay from the balcony after sunset, with the pool below"
+};
+const primo=new WeakMap();
+const traduci=()=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.data.trim()||n.parentElement.closest('script,style,noscript,.vivo,.lingua,#lingua2,[data-f]'))continue;if(!primo.has(n))primo.set(n,n.data);const o=primo.get(n),k=o.trim();n.data=lingua==='en'&&EN[k]?o.replace(k,()=>EN[k]):o}
+ document.querySelectorAll('img[alt]').forEach(i=>{if(!i.alt||i.closest('dialog'))return;i.dataset.it??=i.alt;i.alt=lingua==='en'&&EN[i.dataset.it]||i.dataset.it});
+ document.documentElement.lang=lingua;document.querySelector('nav').setAttribute('aria-label',d2('Sezioni','Sections'));$('grande').setAttribute('aria-label',d2('Foto ingrandita','Enlarged photo'));$('lingua').textContent=d2('EN','IT');$('lingua').setAttribute('aria-label',d2('English version','Versione italiana'));$('lingua2').textContent=d2('English version','Versione italiana');$('esito').textContent='';avviso('');fisse();aggiorna()};
+const cambia=()=>{lingua=d2('en','it');try{localStorage.setItem('lingua',lingua)}catch{}traduci()};$('lingua').addEventListener('click',cambia);$('lingua2').addEventListener('click',cambia);
+
+// ---------- foto ingrandite
+const Q=$('grande'),gi=Q.querySelector('img'),tutte=[...document.querySelectorAll('.cornice')];let qui=0;
+const mostra=n=>{caricaFoto();qui=(n+tutte.length)%tutte.length;const i=tutte[qui].querySelector('img');gi.src=i.src;gi.alt=i.alt;$('didascalia').textContent=`${qui+1} ${d2('di','of')} ${tutte.length}`};
+tutte.forEach((b,n)=>b.addEventListener('click',()=>{mostra(n);Q.showModal()}));$('avanti').addEventListener('click',()=>mostra(qui+1));$('indietro').addEventListener('click',()=>mostra(qui-1));$('chiudi').addEventListener('click',()=>Q.close());
+Q.addEventListener('click',e=>{if(e.target===Q)Q.close()});Q.addEventListener('keydown',e=>{if(e.key==='ArrowRight')mostra(qui+1);if(e.key==='ArrowLeft')mostra(qui-1)});
+let tx=0;Q.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});Q.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)mostra(qui+(d<0?1:-1))},{passive:true});
+
+// ---------- barra, onde e sole della giornata
+const viste={},barra=new IntersectionObserver(v=>{v.forEach(e=>viste[e.target.id]=e.isIntersecting);$('barra').classList.toggle('su',viste.alba===false&&!viste.scrivi)});['alba','scrivi'].forEach(i=>barra.observe($(i)));
+const occhio=new IntersectionObserver(v=>v.forEach(e=>e.target.classList.toggle('ferma',!e.isIntersecting)));document.querySelectorAll('.bordo').forEach(e=>occhio.observe(e));
+const via=$('via'),lungo=via.getTotalLength(),fermo=matchMedia('(prefers-reduced-motion:reduce)');let attesa=false;
+const muovi=()=>{attesa=false;if(fermo.matches)return;const H=innerHeight,s=$('giorno').getBoundingClientRect();if(s.bottom<-200||s.top>H+100)return;
+ const ore=[...$('ore').children],ci=ore.map(l=>l.getBoundingClientRect().top<H*.68);$('ore').classList.add('segue');ore.forEach((l,i)=>{l.classList.toggle('ci',ci[i]);l.classList.toggle('passata',!!ci[i+1])});
+ const q=$('arco').getBoundingClientRect(),p=via.getPointAtLength(lungo*Math.max(0,Math.min(1,(H*.92-q.top)/(H*.85))));$('astro').setAttribute('transform',`translate(${p.x} ${p.y})`)};
+addEventListener('scroll',()=>{if(!attesa){attesa=true;requestAnimationFrame(muovi)}},{passive:true});addEventListener('resize',muovi);
+
+// ---------- partenza: se la pagina si aggiorna mentre qualcuno sta scegliendo, le sue scelte restano
+traduci();muovi();
+const caldo=window.claude?.hot;
+caldo?.snapshot?.(()=>({v:1,a:S.a,p:S.p,n:S.n,b:S.b,i:S.i,nome:$('nome').value}));
+caldo?.ready?.(d=>{if(d?.v!==1)return;Object.assign(S,{a:d.a??null,p:d.p??null,n:d.n||S.n,b:!!d.b,i:d.i||0});$('nome').value=d.nome||'';aggiorna()});
+
+// ---------- giorni occupati su Airbnb e Booking (solo se il sito è online e i link sono in calendari.php)
+if(window.CALENDARI&&/^http/.test(location.protocol))fetch(window.CALENDARI).then(r=>r.json()).then(j=>{
+ const nuovi=j.occupati.map(([a,p])=>[daTesto(a),daTesto(p)]).filter(([a,p])=>p>a);if(!nuovi.length)return;presi.push(...nuovi);
+ const tolta=S.a!==null&&(S.p===null?occupato(S.a):presi.some(([a,p])=>a<S.p&&p>S.a));if(tolta)S.a=S.p=null;
+ aggiorna();if(tolta)avviso(d2('Quei giorni sono appena risultati occupati: scegline altri.','Those days have just turned out to be taken: please choose others.'))}).catch(()=>{});
+}
+</script>
+<script>
+// MENÙ A TENDINA: si chiude con una voce, un tocco fuori o Esc. Resta sempre visibile: sul telefono, dopo la prima schermata, diventa un tondino.
+{const m=document.getElementById('menu'),b=document.getElementById('apriMenu'),apri=s=>{m.classList.toggle('aperto',s);b.setAttribute('aria-expanded',s)};
+b.addEventListener('click',()=>apri(!m.classList.contains('aperto')));
+document.addEventListener('click',e=>{if(!m.contains(e.target))apri(false);else if(e.target.closest('a')){apri(false);e.target.closest('a').blur()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('aperto')){apri(false);b.focus()}});
+const piccolo=()=>m.classList.toggle('via',scrollY>innerHeight*.6);addEventListener('scroll',piccolo,{passive:true});piccolo()}
+</script>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[href^="https://wa.me"],a[href^="mailto:"],a[href^="tel:"]');if(a){e.preventDefault();alert('Sito di esempio: i contatti non sono veri.')}},true)</script>
+</body>
+</html>
